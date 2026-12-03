@@ -6,29 +6,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Agendamento | Barbearia Rapa Corte</title>
   <link href="img/layout/favicon.png" rel="icon" type="image/png">
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
   <header>
-    <a href="index.html" aria-label="Página inicial"></a>
-    <img src="img/layout/logo.png" alt="Logo da Barbearia Rapa Corte" class="logo" /></a>
+    <a href="main.html" aria-label="Página inicial"/>
+    <img src="img/layout/logo.png" alt="Logo da Barbearia Rapa Corte" class="logo"></a>
     <button class="menu-button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu" type="button">
       ☰
     </button>
     <nav aria-label="Navegação principal">
       <ul class="navegacao" id="menu">
-        <li><a href="index.html">Home</a></li>
+        <li><a href="main.html">Home</a></li>
         <li><a href="servicos.html">Serviços</a></li>
-        <li><a href="index.html#sobre">Sobre nós</a></li>
-        <li><a href="index.html#contato">Contato</a></li>
+        <li><a href="main.html#sobre">Sobre nós</a></li>
+        <li><a href="main.html#contato">Contato</a></li>
       </ul>
     </nav>
     <div class="btn-header">
       <a class="btn-login" href="login.html"><button type="button">Login</button></a>
       <a class="btn-agendamento" href="agendamento.html">
         <button type="button">Agendar Horário!</button></a>
-      >
     </div>
   </header>
 
@@ -44,7 +43,7 @@
             autocomplete="name" required />
         </div>
         <div class="form-group">
-          <label for="telefone">Telefone / WhatsApp</label><input id="telefone" name="telefone" type="tel"
+          <label for="telefone">Telefone</label><input id="telefone" name="telefone" type="tel"
             placeholder="(11) 99999-9999" autocomplete="tel" required />
         </div>
         <div class="form-group">
@@ -52,7 +51,7 @@
             placeholder="seuemail@exemplo.com" autocomplete="email" required />
         </div>
         <div class="form-group">
-          <label for="servico">Serviço desejado</label><select id="servico" name="servico" required>
+          <label for="servico">Serviço</label><select id="servico" name="servico" required>
             <option value="">Selecione um serviço</option>
             <option>Corte de cabelo</option>
             <option>Barba</option>
@@ -61,20 +60,20 @@
           </select>
         </div>
         <div class="form-group">
-          <label for="data">Data desejada</label><input id="data" name="data" type="date" required />
+          <label for="data">Data</label><input id="data" name="data" type="date" required />
         </div>
         <div class="form-group">
           <label for="horario">Horário desejado</label><select id="horario" name="horario" required>
             <option value="">Selecione um horário</option>
-            <option>09:00</option>
-            <option>10:00</option>
-            <option>11:00</option>
-            <option>13:00</option>
             <option>14:00</option>
             <option>15:00</option>
             <option>16:00</option>
             <option>17:00</option>
             <option>18:00</option>
+            <option>19:00</option>
+            <option>20:00</option>
+            <option>21:00</option>
+            <option>22:00</option>
           </select>
         </div>
         <div class="form-group full">
@@ -82,10 +81,7 @@
             placeholder="Conte algo que devemos saber..."></textarea>
         </div>
       </div>
-      <p class="form-note">
-        Este formulário é apenas visual nesta versão. O envio e a confirmação
-        dependem da integração com o back-end.
-      </p>
+
       <button class="btn btn-primary" type="submit">
         Solicitar agendamento
       </button>
@@ -112,7 +108,7 @@
   <footer id="contato">
     <div class="footer-content">
       <div class="footer-section">
-        <h3>Barbearia Rapa Corte</h3>
+        <h3>💈 Barbearia Rapa Corte💈</h3>
         <p>Endereço: Av. Zaki Narchi, 17 - Carandiru, São Paulo-SP</p>
         <p>Telefone: (+55) 11 99181-8819</p>
         <div class="social">
