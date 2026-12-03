@@ -1,0 +1,206 @@
+:root {
+  --bg: #2b2b2b;
+  --surface: #383838;
+  --surface2: #272727;
+  --gold: #f2c94c;
+  --text: #f7f7f7;
+  --muted: #c9c9c9;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+img {
+  max-width: 100%;
+}
+a {
+  color: inherit;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: var(--surface2);
+  border-bottom: 2px solid var(--gold);
+  padding: 8px 22px;
+  position: relative;
+  z-index: 5;
+}
+.logo {
+  width: 90px;
+  height: auto;
+  display: block;
+}
+header nav {
+  margin-left: auto;
+}
+.navegacao {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.navegacao li a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: bold;
+  transition: color 0.2s;
+}
+.navegacao li a:hover,
+.navegacao li a.ativo {
+  color: var(--gold);
+}
+.btn-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+}
+.btn-header a {
+  text-decoration: none;
+}
+.btn-header button,
+.btn,
+.btn-card {
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    background 0.2s;
+}
+.btn-header button:hover,
+.btn:hover,
+.btn-card:hover {
+  transform: translateY(-2px);
+}
+.btn-login button {
+  background: #eee;
+  color: #222;
+}
+.btn-agendamento button,
+.btn-primary,
+.btn-card {
+  background: var(--gold);
+  color: #171717;
+}
+.menu-button {
+  display: none;
+  background: none;
+  border: 0;
+  color: var(--gold);
+  font-size: 30px;
+  cursor: pointer;
+}
+.page-intro {
+  text-align: center;
+  padding: 48px 20px 24px;
+}
+.page-intro h1 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin: 0 0 8px;
+  color: var(--gold);
+}
+.page-intro p {
+  margin: 0;
+  color: var(--muted);
+}
+footer {
+  background: var(--surface2);
+  color: var(--text);
+  text-align: center;
+  padding: 24px 16px;
+  border-top: 2px solid var(--gold);
+  margin-top: 50px;
+}
+footer p {
+  margin: 5px;
+}
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 14px;
+}
+.social img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  transition: transform 0.2s;
+}
+.social a:hover img {
+  transform: scale(1.12);
+}
+@media (max-width: 800px) {
+  header {
+    flex-wrap: wrap;
+    padding: 8px 14px;
+  }
+  .logo {
+    width: 75px;
+  }
+  .menu-button {
+    display: block;
+    margin-left: auto;
+  }
+  header nav {
+    width: 100%;
+    order: 3;
+    margin: 0;
+  }
+  .navegacao {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 0;
+  }
+  .navegacao.aberto {
+    display: flex;
+  }
+  .navegacao li {
+    text-align: center;
+  }
+  .navegacao li a {
+    display: block;
+    padding: 10px;
+  }
+  .btn-header {
+    order: 2;
+    gap: 6px;
+  }
+  .btn-header button {
+    padding: 9px 10px;
+    font-size: 0.85rem;
+  }
+}
+@media (max-width: 430px) {
+  .btn-header {
+    width: 100%;
+    justify-content: center;
+    order: 4;
+    padding-bottom: 8px;
+  }
+  .btn-header a {
+    flex: 1;
+  }
+  .btn-header button {
+    width: 100%;
+  }
+}

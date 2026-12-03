@@ -1,0 +1,110 @@
+.sec-login {
+  padding: 55px 16px;
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container-login {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  border: 1px solid #656565;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #383838;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22);
+}
+.login-form,
+.cadastro-form {
+  display: flex;
+  align-items: stretch;
+  min-height: 390px;
+}
+.login-header,
+.cadastro-header {
+  width: 40%;
+  padding: 45px 30px;
+  background: #272727;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.login-header h1,
+.cadastro-header h1 {
+  color: var(--gold);
+  margin: 0 0 10px;
+}
+.login-header p,
+.cadastro-header p {
+  color: var(--muted);
+  margin: 0;
+}
+.login-fields,
+.cadastro-fields {
+  width: 60%;
+  padding: 35px 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.login-fields h2,
+.cadastro-fields h2 {
+  text-align: center;
+  margin: 0 0 22px;
+  color: var(--gold);
+}
+.login-fields input,
+.cadastro-fields input {
+  width: 100%;
+  margin-bottom: 15px;
+  border: 1px solid #777;
+  border-radius: 6px;
+  padding: 12px 14px;
+  background: #292929;
+  color: #fff;
+  font: inherit;
+  outline: none;
+}
+.login-fields input:focus,
+.cadastro-fields input:focus {
+  border-color: var(--gold);
+}
+.login-fields button,
+.cadastro-fields button {
+  width: 100%;
+  padding: 12px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--gold);
+  font-weight: bold;
+  cursor: pointer;
+}
+.login-fields p,
+.cadastro-fields p {
+  text-align: center;
+  color: var(--muted);
+  margin: 16px 0 0;
+}
+.login-fields a,
+.cadastro-fields a {
+  color: var(--gold);
+}
+@media (max-width: 650px) {
+  .login-form,
+  .cadastro-form {
+    flex-direction: column;
+  }
+  .login-header,
+  .cadastro-header,
+  .login-fields,
+  .cadastro-fields {
+    width: 100%;
+    padding: 25px;
+  }
+  .login-header,
+  .cadastro-header {
+    text-align: center;
+    min-height: 130px;
+  }
+}

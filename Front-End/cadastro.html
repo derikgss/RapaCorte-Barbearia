@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro | Barbearia Rapa Corte</title>
+  <link href="img/layout/favicon.png" rel="icon" type="image/png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <header>
+    <a href="index.html" aria-label="Página inicial"><img src="img/layout/logo.png" alt="Logo da Barbearia Rapa Corte"
+        class="logo" /></a>
+    <button class="menu-button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu" type="button">
+      ☰
+    </button>
+    <nav aria-label="Navegação principal">
+      <ul class="navegacao" id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="index.html#sobre">Sobre nós</a></li>
+        <li><a href="index.html#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="btn-header">
+      <a class="btn-login" href="login.html"><button type="button">Login</button></a><a class="btn-agendamento"
+        href="agendamento.html"><button type="button">Agendar Horário!</button></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="sec-login">
+      <div class="container-login">
+        <div class="cadastro-form">
+          <div class="cadastro-header">
+            <h1>Crie sua conta!</h1>
+            <p>Cadastre-se para facilitar seus próximos agendamentos.</p>
+          </div>
+          <div class="cadastro-fields">
+            <h2>Cadastro</h2>
+            <form id="form-cadastro">
+              <input type="text" name="nome" placeholder="Nome completo" autocomplete="name" aria-label="Nome completo"
+                required />
+              <input type="email" name="email" placeholder="E-mail" autocomplete="email" aria-label="E-mail" required />
+              <input type="tel" name="telefone" placeholder="Telefone" autocomplete="tel" aria-label="Telefone"
+                required />
+              <input type="password" name="senha" placeholder="Senha" autocomplete="new-password" aria-label="Senha"
+                minlength="6" required />
+              <input type="password" name="confirmarSenha" placeholder="Confirmar senha" autocomplete="new-password"
+                aria-label="Confirmar senha" minlength="6" required />
+              <button type="submit">Cadastrar</button>
+              <p>Já possui uma conta? <a href="login.html">Faça login</a></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+    document
+      .getElementById("form-cadastro")
+      .addEventListener("submit", function (e) {
+        e.preventDefault();
+        const f = e.currentTarget;
+        if (f.senha.value !== f.confirmarSenha.value) {
+          alert("As senhas não conferem.");
+          return;
+        }
+        alert(
+          "Cadastro demonstrativo: conecte o back-end para registrar a conta.",
+        );
+      });
+  </script>
+
+  <footer id="contato">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Barbearia Rapa Corte</h3>
+        <p>Endereço: Av. Zaki Narchi, 17 - Carandiru, São Paulo-SP</p>
+        <p>Telefone: (+55) 11 99181-8819</p>
+        <div class="social">
+          <a href="https://wa.me/5511991818819" target="_blank" rel="noopener noreferrer"><img
+              src="img/layout/whatsapp.png" alt="WhatsApp" /></a>
+          <a href="https://www.instagram.com/rapacorte.oficial/" target="_blank" rel="noopener noreferrer"><img
+              src="img/layout/insta.png" alt="Instagram" /></a>
+          <a href="https://www.tiktok.com/@rapacorte.oficial" target="_blank" rel="noopener noreferrer"><img
+              src="img/layout/tiktok.png" alt="TikTok" /></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/menu.js"></script>
+</body>
+
+</html>

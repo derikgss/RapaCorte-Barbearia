@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Início | Barbearia Rapa Corte</title>
+  <link href="img/layout/favicon.png" rel="icon" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header>
+    <a aria-label="Página inicial">
+      <img src="img/layout/logo.png" alt="Logo da Barbearia Rapa Corte" class="logo"></a>
+    <button class="menu-button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu" type="button">
+      ☰
+    </button>
+    <nav aria-label="Navegação principal">
+      <ul class="navegacao" id="menu">
+        <li><a href="main.html">Home</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="main.html#sobre">Sobre nós</a></li>
+        <li><a href="main.html#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="btn-header">
+      <a class="btn-login" href="login.html"><button type="button">Login</button></a><a class="btn-agendamento"
+        href="agendamento.html"><button type="button">Agendar Horário!</button></a>
+    </div>
+  </header>
+
+  <section class="banner">
+    <h2>Bem-vindo à barbearia</h2>
+    <img src="img/layout/escrita.png" alt="Barbearia Rapa Cortes" />
+    <p>Agende seu horário e venha se sentir bem!</p>
+    <a href="agendamento.html"><button type="button">Agendar Horário</button></a>
+  </section>
+  <section class="servicos" aria-label="Destaques dos serviços">
+    <article class="servico">
+      <img src="img/servicos/corteamericano.png" alt="Exemplo de corte americano" />
+      <h3>Corte de Cabelo</h3>
+      <p>Profissionais qualificados para um corte perfeito.</p>
+      <a class="btn-card" href="agendamento.html">Agende Agora!</a>
+    </article>
+    <article class="servico">
+      <img src="img/servicos/pintura.png" alt="Exemplo de pintura de cabelo" />
+      <h3>Pintura</h3>
+      <p>Renove seu visual com estilo e personalidade.</p>
+      <a class="btn-card" href="agendamento.html">Agende Agora!</a>
+    </article>
+    <article class="servico">
+      <img src="img/servicos/barba.png" alt="Exemplo de barba" />
+      <h3>Barba</h3>
+      <p>Cuidados e acabamento para manter sua barba alinhada.</p>
+      <a class="btn-card" href="agendamento.html">Agende Agora!</a>
+    </article>
+    <article class="servico">
+      <img src="img/servicos/luzes.png" alt="Exemplo de luzes no cabelo" />
+      <h3>Luzes</h3>
+      <p>Um visual moderno para destacar seu estilo.</p>
+      <a class="btn-card" href="agendamento.html">Agende Agora!</a>
+    </article>
+  </section>
+  <section class="btn-servicos">
+    <a href="servicos.html"><button type="button">Ver Todos os Serviços</button></a>
+  </section>
+  <section class="sobre" id="sobre">
+    <img src="/Front-End/img/layout/sobre.png" alt="Ambiente da Barbearia Rapa Cortes" />
+    <div class="sobre-nos">
+      <h2>Sobre Nós</h2>
+      <p>
+        Somos uma barbearia dedicada a oferecer cortes de cabelo e serviços de
+        barbearia de alta qualidade. Nossa equipe de profissionais é
+        apaixonada pelo que faz e está sempre atualizada com as últimas
+        tendências e técnicas.
+      </p>
+      <p>
+        Nosso objetivo é proporcionar uma experiência única aos nossos
+        clientes, garantindo que saiam satisfeitos e com um visual impecável.
+      </p>
+    </div>
+  </section>
+
+  <footer id="contato">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Barbearia Rapa Corte</h3>
+        <p>Endereço: Av. Zaki Narchi, 17 - Carandiru, São Paulo-SP</p>
+        <p>Telefone: (+55) 11 99181-8819</p>
+        <div class="social">
+          <a href="https://wa.me/5511991818819" target="_blank" rel="noopener noreferrer"><img
+              src="img/layout/whatsapp.png" alt="WhatsApp" /></a>
+          <a href="https://www.instagram.com/rapacorte.oficial/" target="_blank" rel="noopener noreferrer"><img
+              src="img/layout/insta.png" alt="Instagram" /></a>
+          <a href="https://www.tiktok.com/@rapacorte.oficial" target="_blank" rel="noopener noreferrer"><img
+              src="img/layout/tiktok.png" alt="TikTok" /></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/menu.js"></script>
+</body>
+
+</html>
